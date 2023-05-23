@@ -1,7 +1,7 @@
 TNS start menu
 The Northern Struggle (TNS) is a alternate history mod for Victoria II.
 
-How to install the mod
+# How to install the mod
 TNS can be downloaded from either GitHub or from Mod DB. The difference between the two is that Mod DB has proper versions of the mod and GitHub is updated more often.
 
 [Mod DB page](https://www.moddb.com/mods/the-northern-struggle) | Select the most recent version. On the next page, click the red "DOWNLOAD NOW!" button underneath the mod heading.
@@ -10,5 +10,5 @@ TNS can be downloaded from either GitHub or from Mod DB. The difference between 
 
 Once you have downloaded the ZIP, extract the contents to the mod folder in your Victoria 2 file directory. You should end up with a folder named "struggle" and a document named "struggle.mod".
 
-Mod Discord
+# Mod Discord
 To join the Discord server, click [here](https://discord.gg/6ryq2DUt6n).
