@@ -13,7 +13,7 @@ The Celtic colony of Afallon [Avalon] was officially established in 1657 to furt
 
 # Asia
 ## Japan
-> Kublai Khan's first invasion of Japan was a success, leading to Yuan domination of Japan and the end of the Kamakura shogunate. The country was reorganised into a more-centralised, semi-autonomous vassal, with the Emperor of Japan having to use the title "King of Japan".
+~~ Kublai Khan's first invasion of Japan was a success, leading to Yuan domination of Japan and the end of the Kamakura shogunate. The country was reorganised into a more-centralised, semi-autonomous vassal, with the Emperor of Japan having to use the title "King of Japan".~~
  The coast of the Russian Far East and Alaska were colonised Japan, as was part of [the Philippines].
 
 ## Korea
