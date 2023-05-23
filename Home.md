@@ -1,4 +1,6 @@
 
+![NSTLogo](https://github.com/Destaro/TNS/assets/101360590/52292c43-6fe3-4b99-befd-21e2df7ea06d)
+
 **The Northern Struggle**  _(TNS)_ is a alternate history mod for Victoria II.**
 
 # How to install the mod
