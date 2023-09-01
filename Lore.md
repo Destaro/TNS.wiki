@@ -11,6 +11,10 @@ Norse rule was loose, to the point where it only consisted of demands of tribute
 
 The Celtic colony of Afallon [Avalon] was officially established in 1657 to further contend with the Norse, and was expanded through war and diplomacy. It has an origin in settlements established by Briton Pioneers and Exiles during the time of Norse control. Through time, it has come to dominate a large part of the continent south of the [St Lawrence].
 
+# Libya
+## Carthage
+
+
 # Asia
 ## Japan
  The coast of the Russian Far East and Alaska were colonised Japan, as was part of [the Philippines].
