@@ -14,6 +14,10 @@ Norse rule was loose, to the point where it only consisted of demands of tribute
 
 The Celtic colony of Afallon [Avalon] was officially established in 1657 to further contend with the Norse, and was expanded through war and diplomacy. It has an origin in settlements established by Briton Pioneers and Exiles during the time of Norse control. Through time, it has come to dominate a large part of the continent south of the [St Lawrence].
 
+## The Godigos and Vandalos of Hispania
+During the great migration period following the fall of the Western Roman Empire Visigoths and Vandals went on to conquer the lands of Hispania failing to cross the sea into Africa and eventually settling the land being integrated into the local culture and languages and forming multiple kingdoms with the most prominent one being Toledu the major rival to Carthage in the peninsula and the only one strong enough to sail the seas and found their own colony in the new world stablishing Nova Toledu, in the current years Toledu seeks to unify the peninsula and kick the Africans out of it once and for all and possibly, even if it seems unbelieviable, find the power to claim the prestigious title of Romans, but that just seems like a far away dream to the monarchs of Toledu. 
+
+
 # Libya
 ## Carthage
 After the Split of the Roman Empire into three pieces the region of africa (widely known as Carthage) became the third part of the splintered empire but finding itself in a convenient position, which, allowed it to survive the hurdles the other two parts of the empire faced and even allowed it to seek out a great colonial empire in the continent to the west in andronica.
