@@ -13,7 +13,7 @@ The Celtic colony of Afallon [Avalon] was officially established in 1657 to furt
 
 # Libya
 ## Carthage
-
+After the Split of the Roman Empire into three pieces the region of africa (widely known as Carthage) became the third part of the splintered empire but finding itself in a convenient position, which, allowed it to survive the hurdles the other two parts of the empire faced, regardless of ups and downs Carthage in the modern day considers itself the last true inheritors of rome.
 
 # Asia
 ## Japan
