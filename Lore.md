@@ -34,6 +34,15 @@ In the Heyday of the TransAtlantic slave trade the kingdom of the kongo became a
 ## The Deserters across South Libya
 Around the southern coast of the continent Nordic and frankish colonies have appeared in the last couple centuries bringing in settlers from europe due to the favourable climate, the most prominent would be the nordic colony of Nye Heymat altough a growing independence movement threatens its status as a colony, close to it the ex-frankish settler colonies who broke off seek to stablish themselves in the region while having to fight the local kingdoms and tribes, luckily for them, they possess more modern technology which should make their population more capable of balancing the scales in spite of their lower numbers.
 
+# Himilconis
+## Avalon
+
+# Andronica
+## Selbapunnica
+The gargantuan Ex-Colony of Carthage on the east side of the continent and currently its most powerful nation on it.
+ relatevely recently it managed to obtain its independence rather peacefully and now sets its eyes in the west with a growing idea among many in the goverment that it is their destiny to claim it, altough this wont be an easy task, with the Natives inside the nation and the Ex-frankish colonies in the Sallian and incan lands they have a multitude of adversaries to conquer if they are to dominate the continent.
+
+
 # Asia
 ## Japan
  The coast of the Russian Far East and Alaska were colonised Japan, as was part of [the Philippines].
