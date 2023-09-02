@@ -28,6 +28,9 @@ After the Split of the Roman Empire into three pieces the region of africa (wide
 Across the years they have often tried to recover control of the mediterranean with diferent degrees of success but ultimately always failling to properly maintain a permanent ocupation of the eternal city and the eastern capital, with its own set of problems due to the barbarian kingdoms in italia and hispania regularly fighting back against the attempts that have been done troughout the years to recover the west and altough its position is favorable they still were victim of invasions and rebellions in of their dominions from Selbapunnica in the west their giant colony in Andronica to the east across Egypt, and the Levant with the last major prominent invader (who was also defeated ultimately) being Kachuskaya and in the wake of their defeat Carthage seeks to recover full control of egypt and the levant possibly once more.
  Regardless of ups and downs Carthage in the modern day considers itself the last true inheritors of Rome and the ones who will one day reunite the greatest empire in human history.
 
+## The Deserters across South Libya
+Around the southern coast of the continent Nordic and frankish colonies have appeared in the last couple centuries bringing in settlers from europe due to the favourable climate, the most prominent would be the nordic colony of Nye Heymat altough a growing independence movement threatens its status as a colony, close to it the ex-frankish settler colonies who broke off seek to stablish themselves in the region while having to fight the local kingdoms and tribes, luckily for them, they possess more modern technology which should make their population more capable of balancing the scales in spite of their lower numbers.
+
 # Asia
 ## Japan
  The coast of the Russian Far East and Alaska were colonised Japan, as was part of [the Philippines].
