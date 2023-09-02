@@ -36,6 +36,7 @@ Around the southern coast of the continent Nordic and frankish colonies have app
 
 # Himilconis
 ## Avalon
+Paradise on earth, or at least that is how it was supposed to be, no, in reality the Celtic colony that once was under control of Prydain and actively competign against the lost Nordics colonies and the franks in the region is now free after undergoing missmanagment by the European overlords who had promised the people going there that they would create paradise on earth and the name would suggest, due to these lies, corruption, mistreatment of settlers and a multitude of wars the people in avalon eventually had enough and after a conflict with the europeans managed to achieve their independence, now, altough many think the dream of paradise is dead many also believe in this uncertain period the land of apple trees may be able to conquer and prosper in these lands surrounded by many who also seek the domination of the coast and beyond, time will tell if their paradise is indeed, stil achievable.
 
 # Andronica
 ## Selbapunnica
