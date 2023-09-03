@@ -13,6 +13,9 @@ Once, several centuries ago, an empire of saxons rose up, threatening the Nordic
 ## Bolkania
 After the bulgars reached their current place during the migration period they settled the land and conquered the regions surrounding them and obtaining multiple vassal states and crown kingdoms, they wish to conquer the baltic and black sea for which they started a war against the weakened power of North and have had multiple conflicts with the hungarians to the south, the idea of panslavism has become larger in the latter years and with the fractured Ruthenia this idea seems very much achievable.
 
+## Ruthenia
+After the recent Devastating war the nation has completely fractured into many states along with some non-slavic people claiming independence, it currently is in a state of full blown civil war and it is unknown who will come out of this on top altough one of the biggest candidates is the Grand Principality of Ruthenia the claimants of the name in the north of the fractured state, it seems like it has one of the biggest chance due to strategic positioning but lack of population like the more southern states means they need to play their cards right, regardless of all these troubles they must hurry on reuniting the nation or outsiders on the west with interests on the Rusyns may take advantage of this weak state to gain power and land in the region.
+
 ## The Balkans
 A land filled with recent conflicts, the southern balkans are currently dominated by the revived byzantine empire, nowadays known as Rhomania, in response to the invasion of europe by Kachuskaya, altough they posses the prestigious title of roman they are riddled with issues, particularly betwen the latin and hellenic parts of their nation which make the bulk of it. 
 Not only that Kachuskaya at the other side of the bosphorus strait still desires to recover their conquered land despite their great defeat.
