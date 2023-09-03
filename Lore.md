@@ -25,6 +25,8 @@ The Celtic colony of Afallon [Avalon] was officially established in 1657 to furt
 ## The Godigos and Vandalos of Hispania
 During the great migration period following the fall of the Western Roman Empire Visigoths and Vandals went on to conquer the lands of Hispania failing to cross the sea into Africa and eventually settling the land being integrated into the local culture and languages and forming multiple kingdoms with the most prominent one being Toledu the major rival to Carthage in the peninsula and the only one strong enough to sail the seas and found their own colony in the new world stablishing Nova Toledu, in the current years Toledu seeks to unify the peninsula and kick the Africans out of it once and for all and possibly, even if it seems unbelieviable, find the power to claim the prestigious title of Romans, but that just seems like a far away dream to the monarchs of Toledu. 
 
+## Hungary
+A not particularly important nation in wider european matters but in a rather coveted piece of land due to its coastline with the black sea has led the Hungarian people to become accustome to conflict and to protect their borders from the multiple invaders they have faced ever since they arrived and settled the crimean peninsula and its surroundings.
 
 # Libya
 ## Carthage
