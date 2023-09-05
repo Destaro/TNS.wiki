@@ -62,7 +62,8 @@ The gargantuan Ex-Colony of Carthage on the east side of the continent and curre
 
 # Asia
 ## Japan
- The coast of the Russian Far East and Alaska were colonised Japan, as was part of [the Philippines].
+ The most developed nation in the far east albeit currently suffering from internal division due to clans and local strong men and with rumours running rampant about a possible civil war, the rising sun
+The coast of the Kamchaktan Far East and Alaska were colonised by Japan as was part of [the Philippines] who on their colonial ventures across the last 400 years and thanks to the currents on the pacific sea were able to reach what is now now as the northwestern tip of the Himilconian continent.
 
 ## Korea
 Korean commerce and naval power would increase during the Age of Commerce. Korean involvement in the Philippines would develop over the centuries. After Japan had discovered Australia, Korea would also send expeditions. A few colonies would be established in Australia, which would be given independence as Korea turned to isolationism.
