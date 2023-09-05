@@ -10,6 +10,9 @@ Altough currently in a fiery civil war the Franks across the last several houndr
 ## The Germans
 Once, several centuries ago, an empire of saxons rose up, threatening the Nordics, battling the Franks, pushing its borders into Slavic and Rumenan territory and eventually defeated by all of them and most of it being integrated into the Franks, regardless much time has passed and a new claimant of the old great saxon empire has risen up once more to unite the germans, with the southern states being weaker it seems they are the ones to achieve such a dream, still, this dream wont be easy to fulfill as they face their old rivals on the Nordics the Franks and even new Slavs who dont find the union of such a nation so sweet, regardless, they steel their resolve to see who will dominate the german lands on the coming centuries.
 
+## Magna Rumena
+From Roman slaves on the very old days to dominating the lands of Moravia the Romantic speakers have managed trought cunningness and military might to dominate the lands surronding them and into the pannonian basin defeating many enemies from Germanic and Slavic tribes to Aromanians reaching the Carpatian mountain range.
+
 ## Bolkania
 After the bulgars reached their current place during the migration period they settled the land and conquered the regions surrounding them and obtaining multiple vassal states and crown kingdoms, they wish to conquer the baltic and black sea for which they started a war against the weakened power of North and have had multiple conflicts with the hungarians to the south, the idea of panslavism has become larger in the latter years and with the fractured Ruthenia this idea seems very much achievable.
 
