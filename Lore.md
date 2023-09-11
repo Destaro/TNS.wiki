@@ -68,7 +68,7 @@ The recently independent ex-frankish slave colony controlling the southern tip o
 With a grudge against their old colonial overlords and many border disputes with the punics and incans to the north it is uncertain if they will be able to retain their sovereignty over the lands they occupy but they possess a big potential.
 
 ## The Incans
-Out of the Frankish colonies they stand as an odd one as they had a minimal settling of their land compared to the others and retaining more autonomy and a national identity the long newfound free nation stands at odds with its future
+Out of the Frankish colonies they stand as an odd one as they had a minimal settling of their land compared to the others and retaining more autonomy and a national identity the long newfound free nation stands at odds with its future, especially since their eastern neighbours not only posses border disputes with them but there are worries that they may do a full on invasion to obtain the western coast.
 
 # Asia
 ## Japan
