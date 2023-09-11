@@ -63,6 +63,8 @@ Time has passed and the great Northern Empire is in a period of struggles, rebel
 The gargantuan Ex-Colony of Carthage on the east side of the continent and currently its most powerful nation on it.
  relatevely recently it managed to obtain its independence rather peacefully and now sets its eyes in the west with a growing idea among many in the goverment that it is their destiny to claim it, altough this wont be an easy task, with the Natives inside the nation and the Ex-frankish colonies in the Sallian and incan lands they have a multitude of adversaries to conquer if they are to dominate the continent.
 
+## Frijistaten
+The recently independent ex-frankish slave colony controlling the southern tip of the Andronican continent.
 
 # Asia
 ## Japan
