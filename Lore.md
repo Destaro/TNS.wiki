@@ -65,6 +65,8 @@ The gargantuan Ex-Colony of Carthage on the east side of the continent and curre
 
 ## Frijistaten
 The recently independent ex-frankish slave colony controlling the southern tip of the Andronican continent.
+With a grudge against their old colonial overlords and many border disputes with the punics and incans to the north it is uncertain if they will be able to retain their sovereignty over the lands they occupy but they possess a big potential.
+
 
 # Asia
 ## Japan
