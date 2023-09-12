@@ -63,6 +63,9 @@ Time has passed and the great Northern Empire is in a period of struggles, rebel
 The gargantuan Ex-Colony of Carthage on the east side of the continent and currently its most powerful nation on it.
  relatevely recently it managed to obtain its independence rather peacefully and now sets its eyes in the west with a growing idea among many in the goverment that it is their destiny to claim it, altough this wont be an easy task, with the Natives inside the nation and the Ex-frankish colonies in the Sallian and incan lands they have a multitude of adversaries to conquer if they are to dominate the continent.
 
+## Sallia
+More developed and settled compared to its brother colonies to the south it stands in an interesting position since it doesnt possess natural enemies properly and its position in the Caribbean has atracted immigrants on a rather large scale, they stand in what could be considered a perfect position even more so due to their peaceful independence due to the Frankish civil war, altought they could just focus on maintaining their current borders there are those in the administration who believe that they should take full advantage of their position even if considered perfect the threat of the punics challenges that notion, altough some consider another path one of pursuing influence in the caribbean and maybe even more, the truth is Sallia posseses a great potential in its position and it is up to them how will they take advantage of it.
+
 ## Frijistaten
 The recently independent ex-frankish slave colony controlling the southern tip of the Andronican continent.
 With a grudge against their old colonial overlords and many border disputes with the punics and incans to the north it is uncertain if they will be able to retain their sovereignty over the lands they occupy but they possess a big potential.
